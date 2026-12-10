@@ -61,6 +61,7 @@ under the License.
         <version>test</version>
         <configuration>
           <workspace>${basedir}/../../eclipse/workspaceDoesNotExist</workspace>
+          <downloadSources>true</downloadSources>
         </configuration>
       </plugin>
     </plugins>
