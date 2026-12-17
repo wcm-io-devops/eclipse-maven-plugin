@@ -483,11 +483,8 @@ public abstract class AbstractEclipsePluginIT
 
         request.setDebug( true );
 
-        File mavenSettingsFile = new File( getBasedir(), ".maven-settings.xml" );
-        if ( mavenSettingsFile.exists() )
-        {
-            request.setUserSettingsFile( mavenSettingsFile );
-        }
+        // nested Maven invocations use the default user settings (~/.m2/settings.xml),
+        // which are the central Maven settings in builds with the wcm.io GitHub Actions
 
         if ( switchLocalRepo )
         {
